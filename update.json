@@ -1,9 +1,9 @@
 {
   "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/v44/FF3-mobile-v44.apk",
-  "changelog": "预览区人机对战测试、选动作全场测试、流畅度优化、公告显示修复。",
+  "changelog": "运行测试小窗口、人物打架全动作运行。",
   "forceUpdate": false,
-  "noticeId": "2026-12-19-4",
-  "noticeText": "本次更新：\n\n1. 运行测试改在预览区：测人物人机对战、测背景整体显示、测画面包整体显示\n2. 可以选择动作进行全场测试\n3. 流畅度优化，滑动和播放更顺\n4. 保存素材保存当前浏览的那张图\n5. 应用图标更新\n\n改包前记得备份原包。",
+  "noticeId": "2026-12-19-5",
+  "noticeText": "本次更新：\n\n1. 运行测试改成小窗口，右上角 X 关闭\n2. 人物运行跟引擎一样，可以打架，全部动作都可以运行\n3. 自动战斗和手动控制都可以\n4. 背景、画面包整体显示也在小窗口\n\n改包前记得备份原包。",
   "noticeTitle": "FF3 手机版更新公告",
   "noticeUrl": "",
   "versionCode": 44,
