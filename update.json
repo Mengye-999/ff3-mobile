@@ -1,10 +1,10 @@
 {
   "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/mugen%E6%8B%B3%E7%9A%87%E7%BC%96%E8%BE%91%E5%99%A8/FF3.-v43.apk",
-  "changelog": "新增 GitHub 远程更新与公告：启动自动检查新版和公告，设置里也可手动检查。",
+  "changelog": "预览区人机对战测试、选动作全场测试、流畅度优化。",
   "forceUpdate": false,
-  "noticeId": "2026-12-19-1",
-  "noticeText": "欢迎使用 FF3 手机版！\n\n远程公告已接通：以后有新公告或新版，打开软件就能看到。\n改包前记得备份原包。",
-  "noticeTitle": "FF3 手机版公告",
+  "noticeId": "2026-12-19-3",
+  "noticeText": "本次更新：\n\n1. 运行测试改在预览区：测人物人机对战、测背景整体显示、测画面包整体显示\n2. 可以选择动作进行全场测试\n3. 流畅度优化，滑动和播放更顺\n4. 保存素材保存当前浏览的那张图\n5. 应用图标更新\n\n改包前记得备份原包。",
+  "noticeTitle": "FF3 手机版更新公告",
   "noticeUrl": "",
   "versionCode": 43,
   "versionName": "43.0"
