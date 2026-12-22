@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/v46/FF3-mobile-v46.apk",
-  "changelog": "色板颜色修复、预览叠图修复、像素画色板可上下拉、变量大全补全。",
+  "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/v47/FF3-mobile-v47.apk",
+  "changelog": "本次更新：\n1. 修复头像大小，空白不写回\n2. 精灵编辑新增保存按钮\n3. 打开文件优先使用 MT 管理器\n4. 打开软件弹出新版更新提示\n\n上次更新：\n1. 色板颜色修复\n2. 预览叠图修复\n3. 像素画色板可上下拉\n4. 变量大全补全\n\n改包前记得备份原包。",
   "forceUpdate": false,
-  "noticeId": "2026-12-20-1",
-  "noticeText": "本次更新：\n\n1. 色板颜色修复\n2. 预览叠图修复\n3. 像素画色板可上下拉\n4. 变量大全补全\n\n改包前记得备份原包。",
+  "noticeId": "2026-12-22-1",
+  "noticeText": "本次更新：\n1. 修复头像大小，空白不写回\n2. 精灵编辑新增保存按钮\n3. 打开文件优先使用 MT 管理器\n4. 打开软件弹出新版更新提示\n\n上次更新：\n1. 色板颜色修复\n2. 预览叠图修复\n3. 像素画色板可上下拉\n4. 变量大全补全\n\n改包前记得备份原包。",
   "noticeTitle": "FF3 手机版更新公告",
   "noticeUrl": "",
-  "versionCode": 46,
-  "versionName": "46.0"
+  "versionCode": 47,
+  "versionName": "47.0"
 }
