@@ -1,11 +1,11 @@
 {
-  "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/v51/FF3-mobile-v51.apk",
+  "apkUrl": "https://github.com/Mengye-999/ff3-mobile/releases/download/v51/FF3-mobile-v51.1.apk",
   "changelog": "FF3 手机版 v51.1\n更新内容：\n1. 视频分帧导入（舞台/画面包背景、技能特效，分辨率自定义）\n2. 抽屉布局，画面/代码页签\n3. 舞台位置调试\n4. 属性按包类型\n5. 软件内反馈\n6. 后台保留\n7. 视频背景自动补代码,手动补代码\n8. 变量大全补齐872条\n改包前记得备份原包。",
   "forceUpdate": false,
-  "noticeId": "2026-12-27-2",
+  "noticeId": "2026-12-27-3",
   "noticeText": "FF3 手机版 v51.1\n更新内容：\n1. 视频分帧导入（舞台/画面包背景、技能特效，分辨率自定义）\n2. 抽屉布局，画面/代码页签\n3. 舞台位置调试\n4. 属性按包类型\n5. 软件内反馈\n6. 后台保留\n7. 视频背景自动补代码,手动补代码\n8. 变量大全补齐872条\n改包前记得备份原包。",
   "noticeTitle": "FF3 手机版更新公告",
   "noticeUrl": "",
-  "versionCode": 51,
+  "versionCode": 52,
   "versionName": "51.1"
 }
